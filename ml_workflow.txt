@@ -1,0 +1,40 @@
+
+1. Data Collection
+Data is collected from various sources such as surveys, websites, and databases.
+The data should be relevant to the problem.
+Good quality data improves model accuracy.
+
+2. Data Cleaning
+Data cleaning removes errors, duplicates, and missing values.
+Clean data helps the model learn correctly.
+It improves the reliability of predictions.
+
+3. Feature Selection
+Important input variables are selected for training.
+Irrelevant features are removed.
+This improves efficiency and performance.
+
+4. Train-Test Split
+The dataset is divided into training and testing sets.
+Training data is used to teach the model.
+Testing data evaluates model performance.
+
+5. Model Training
+The algorithm learns patterns from the training data.
+It creates a relationship between features and labels.
+This produces a trained model.
+
+6. Testing
+The trained model is tested on unseen data.
+Predictions are generated and compared with actual values.
+This checks how well the model performs.
+
+7. Evaluation
+Metrics such as MAE and R² Score are used.
+These metrics measure prediction accuracy.
+They help determine model quality.
+
+8. Prediction
+The trained model predicts outcomes for new data.
+Predictions support decision-making.
+This is the final goal of machine learning.
